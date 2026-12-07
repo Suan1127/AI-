@@ -11,7 +11,7 @@ cd ~/camera_test/rps_conveyor
 ../.venv311/bin/python test_engine.py           # 로직 테스트
 ```
 
-`demo.py`와 `collect.py`는 창을 Pi 화면에 띄운다. SSH로 실행할 때는 앞에 `DISPLAY=:0 XAUTHORITY=~/.Xauthority`를 붙인다. 키는 창과 실행한 터미널 양쪽에서 받는다.
+`demo.py`와 `collect.py`는 창을 Pi 화면에 띄운다. SSH로 실행할 때는 앞에 `DISPLAY=:0 XAUTHORITY=~/.Xauthority`를 붙인다. 키는 창과 실행한 터미널 양쪽에서 받는다. `Esc`나 창의 X 버튼으로도 종료된다.
 
 | 파일 | 내용 |
 |---|---|
